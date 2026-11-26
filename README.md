@@ -23,4 +23,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/singhrajpu570-netizen/c-code/tree/master/0405-convert-a-number-to-hexadecimal) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/singhrajpu570-netizen/c-code/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/singhrajpu570-netizen/c-code/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/singhrajpu570-netizen/c-code/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
