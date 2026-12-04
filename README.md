@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/singhrajpu570-netizen/c-code/tree/master/0001-two-sum) |
 | [0074-search-a-2d-matrix](https://github.com/singhrajpu570-netizen/c-code/tree/master/0074-search-a-2d-matrix) |
 | [0217-contains-duplicate](https://github.com/singhrajpu570-netizen/c-code/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/singhrajpu570-netizen/c-code/tree/master/0283-move-zeroes) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/singhrajpu570-netizen/c-code/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/singhrajpu570-netizen/c-code/tree/master/0217-contains-duplicate) |
 ## Sorting
 |  |
