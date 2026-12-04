@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/singhrajpu570-netizen/c-code/tree/master/0074-search-a-2d-matrix) |
 | [0217-contains-duplicate](https://github.com/singhrajpu570-netizen/c-code/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/singhrajpu570-netizen/c-code/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/singhrajpu570-netizen/c-code/tree/master/0303-range-sum-query-immutable) |
 | [0905-sort-array-by-parity](https://github.com/singhrajpu570-netizen/c-code/tree/master/0905-sort-array-by-parity) |
 ## Hash Table
 |  |
@@ -54,4 +55,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/singhrajpu570-netizen/c-code/tree/master/0074-search-a-2d-matrix) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/singhrajpu570-netizen/c-code/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/singhrajpu570-netizen/c-code/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
