@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/singhrajpu570-netizen/c-code/tree/master/0125-valid-palindrome) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/singhrajpu570-netizen/c-code/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Array
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/singhrajpu570-netizen/c-code/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/singhrajpu570-netizen/c-code/tree/master/0283-move-zeroes) |
 | [0905-sort-array-by-parity](https://github.com/singhrajpu570-netizen/c-code/tree/master/0905-sort-array-by-parity) |
 ## Binary Search
